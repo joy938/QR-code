@@ -1,0 +1,2 @@
+-keep class com.joy.qr.** { *; }
+-keep class com.google.zxing.** { *; }
